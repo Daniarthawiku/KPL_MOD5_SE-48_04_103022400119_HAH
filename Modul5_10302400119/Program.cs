@@ -1,2 +1,11 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿public class SimpleDataBase<T>
+{
+    class storedData<T> : SimpleDataBase<List>
+    {
+
+    }
+    class inputDates<T> : SimpleDataBase<List>
+    {
+        public inputDates() { }
+    }
+}
